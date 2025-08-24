@@ -1,0 +1,262 @@
+.display{
+    min-height: auto;
+}
+/* --------------------------------first-section---------------------- */
+.first-sec{
+    height: 400px;
+    text-align: center;
+    padding: 25px 0;
+}
+.first-sec h1{
+    font-size: 40px;
+}
+.container{
+    width: 80%;
+    margin: 0 auto;
+}
+.first-sec p{
+    font-size: 20px;
+    font-weight: 600;
+    margin-top: 10px;
+    margin-bottom: 50px;
+}
+.btn{
+    padding: 10px 40px;
+    border: 2px solid rgb(78, 78, 255);
+    color: rgb(78, 78, 255);
+    font-weight: 600;
+    font-size: 20px;
+    text-decoration: none;
+    border-radius: 40px;
+   
+}
+.btn:hover{
+    background: rgb(78, 78, 255);
+    color: white;
+}
+
+/* --------------------------------second-section---------------------- */
+
+.second-sec{
+    height: auto;
+    padding: 25px 0;
+    background: rgb(131, 179, 255);
+}
+.second-sec h1{
+    text-align: center;
+    padding: 10px 0;
+    font-size: 40px;
+}
+
+.second-sec .desc{
+    width: 85%;
+    margin: 0 auto;
+    font-size: 25px;
+    font-weight: 500;
+    text-align: center;
+    margin-top: 10px;
+}
+.container2{
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.cards .heading{
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+.card .card-p{
+    font-size: 20px;
+    padding: 5px 0;
+}
+.btn2{
+    padding: 10px 40px;
+    border: 2px solid white;
+    color: white;
+    font-weight: 600;
+    font-size: 20px;
+    text-decoration: none;
+    border-radius: 40px;
+}
+.btn2:hover{
+    background: rgb(78, 78, 255);
+    color: white;
+}
+.c{
+    margin-bottom: 40px;
+}
+.img-container img{
+   margin-top: 50px;
+   height: 400px;
+}
+
+/* -------------------------------Third-section------------------------------ */
+
+.third-sec{
+    text-align: center;
+    height: 500px;
+}
+.sec3-heading{
+    padding: 30px;
+}
+.third-sec h1{
+    font-size: 45px;
+}
+.third-sec p{
+    font-size: 25px;
+    margin-top: 15px;
+    margin-bottom: 30px;
+}
+
+.cards2{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.cards2 .sec3-card{
+    height: 100px;
+    width: 30%;
+    border-radius: 10px;
+    background: rgb(50, 129, 255);
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    padding: 0 15px;
+    transition: all 0.2s ease-in-out;
+}
+.sec3-card:hover{
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.4);
+    transform: scale(1.1);
+}
+.sec3-card img{
+    height: 75px;
+}
+.sec3-card p{
+    margin-left: 30px;
+    font-weight: 600;
+    margin-top: 30px;
+    font-size: 20px;
+}
+
+.third-sec-container{
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.third-sec-container h2{
+    font-size: 30px;
+}
+
+
+@media (max-width: 768px) {
+    .first-sec{
+        height: auto;
+        padding: 10px 0 35px 0;
+    }
+    .first-sec h1{
+        font-size: 32px;
+    }    
+    .first-sec p{
+        font-size: 17px;
+        margin-top: 15px;
+        margin-bottom: 30px;
+    }
+    .container{
+        width: 90%;
+        margin: 0 auto;
+    }
+    .btn{
+        padding: 15px 30px;
+        font-size: 17px;
+        border-radius: 40px;
+    }
+    /* --------------------second-section-------------------- */
+    .second-sec{
+        height: auto;
+        padding: 0 0 35px 0;
+    }
+    .second-sec h1{
+        padding: 23px 0;
+        font-size: 30px;
+    }
+    .second-sec .desc{
+        width: 90%;
+        margin: 0 auto;
+        font-size: 20px;
+        margin-top: 0px;
+    }   
+    .container2{
+        display: flex;
+        flex-direction: column;
+    }
+    .cards{
+        margin: 0 25px;
+    }
+    .img-container img{
+        margin-top: 0px;
+        height: 230px;
+    }
+    .cards .heading{
+        margin-bottom: 20px;
+        font-size: 25px;
+    }
+    .card h2{
+        font-size: 20px;
+    }
+    .card .card-p{
+        font-size: 18px;
+        padding: 5px 0;
+    }
+    
+    .btn2{
+        padding: 15px 30px;
+        font-size: 20px;
+        border-radius: 40px;
+    } 
+    .c{
+        margin-bottom: 22px;
+    }
+    /* --------------------third-section-------------------- */
+    .third-sec{
+        height: auto;
+        padding: 0 0 25px 0;
+    }
+    .sec3-heading h1{
+        font-size: 28px;
+    }
+    .third-sec p{
+        font-size: 25px;
+        margin-top: 15px;
+        margin-bottom: 0px;
+    }
+    .cards2{
+        display: flex;
+        flex-direction: column;
+        margin-top: 0px;
+        gap: 18px;
+    }
+    .sec3-card p{
+        margin-left: 60px;
+        margin-top: 7px;
+        font-size: 25px;
+    }
+    .cards2 .sec3-card{
+        height: 100px;
+        width: 90%;
+    }
+    .third-sec-container{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-top: 0px;
+    }
+    .third-sec-container .link{
+        font-size: 25px;
+        padding: 15px 40px;
+    }
+
+}

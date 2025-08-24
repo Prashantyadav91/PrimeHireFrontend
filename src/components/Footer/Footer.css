@@ -1,0 +1,128 @@
+.footer{
+    height: 450px;
+    color: white;  
+}
+.upper-footer{
+    height: 90%;
+    background: rgb(31,41,55);
+    
+}
+.sections{
+    display: flex;
+    justify-content: space-evenly;
+    padding: 50px 0;
+}
+
+.footer-section1 .title{
+    font-size: 15px;
+}
+.footer-section1 img{
+    height: 85px;
+    margin-bottom: 20px;
+}
+
+.footer-section2 {
+    display: flex;
+    flex-direction: column;
+}
+.footer-section2>.links {
+    margin-top: 20px;
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+}
+
+.footer-section3{
+    display: flex;
+    flex-direction: column;
+}
+.footer-section3>.links{
+    margin-top: 20px;
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+}
+.footer-section4{
+    display: flex;
+    flex-direction: column;
+}
+.footer-section4 .pre {
+    margin-top: 20px;
+    font-size: 18px;
+}
+.footer-sec-container{
+    display: flex;
+    gap: 70px;
+}
+
+
+
+/* -------------------------lower-footer-------------------- */
+
+.lower-footer{
+    height: 15%;
+    background: rgb(17,24,39);
+    color: rgb(200, 200, 200);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.lower-footer:hover{
+    color: rgb(177, 177, 177);
+}
+
+
+@media (max-width: 768px) {
+    .footer{
+        min-height: 95vh;
+    }
+    .sections{
+        display: flex;
+        flex-direction: column;
+        gap: 50px;
+    }
+    .footer-section1 {
+        margin: 0 auto;
+    }
+    .footer-section1 img{
+        height: 90px;
+        margin: 0 20px;
+    }
+    .footer-section1 .title{
+        font-size: 20px;
+    }
+    .footer-sec-container{
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+        margin-left: 50px;
+        gap: 50px;
+    }
+    .footer-section3{
+        width: 55%;
+        margin-top: 30px;
+    }
+    .footer-section2 h1,.footer-section3 h1{
+        font-size: 28px;
+    }
+    .footer-section2>.links, .footer-section3>.links{
+        font-size: 20px;
+    }
+    .footer-section4{
+        width: 80%;
+        margin-top: 10px;
+        margin: 0 auto;
+    }
+    .footer-section4 .pre{
+        font-size: 22px;
+    }
+    .footer-section4 .pre2{
+        font-size: 22px;
+        margin-top: -10px;
+    }
+    .lower-footer{
+        height: 8%;
+        font-size: 17px;
+    }
+    
+}

@@ -1,0 +1,74 @@
+.faqs-title{
+    background: rgb(50, 129, 255);
+    height: 100px;
+    display: flex;
+    align-items: center;
+    padding: 0 150px;
+}
+.faqs-container details{
+    margin-left: 180px;
+    width: 80%;
+}
+.faqs-container summary{
+    width: 90%;
+    margin: 2px 0;
+    margin-left: 20px;
+    background: rgb(207, 255, 135);
+    padding: 20px;
+    cursor: pointer;
+    border-radius: 2px;
+}
+.faqs-container{
+    width: 95%;
+    margin: 40px auto;
+}
+.faqs-container h1{
+    margin-bottom: 50px;
+    text-align: center;
+    font-size: 45px;
+}
+
+.faqs-container details>ul{
+    width: 85%;
+    margin-left: 40px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+.faqs-container p{
+    width: 85%;
+    margin-left: 40px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+.faqs-container details>ul>li{
+    margin-top: 10px;
+    margin-left: 30px;
+}
+
+@media (max-width: 768px) {
+    .faqs-title{
+        padding: 0 50px;
+    }
+    .faqs-container details{
+        margin-left: 20px;
+        width: 90%;
+    }
+    .faqs-container summary{
+        width: 100%;
+        margin-left: 0;
+    }
+    .faqs-container h1{
+        font-size: 30px;
+    }
+    .faqs-container details>ul,
+    .faqs-container p{
+        width: 90%;
+        margin-left: 0px;
+    }
+    .ques p{
+        margin-left: 15px;
+    }
+    
+}
